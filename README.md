@@ -1,8 +1,5 @@
 # Market Visit Problem Simulation
 
-<!-- Project Image Placeholder -->
-![Project Image](<placeholder_for_project_image>)
-
 ## Overview
 This project provides a multi-threaded C simulation demonstrating a synchronization problem, specifically focusing on an inventory system with both a physical market and an online store. 
 
